@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.angular/
+.work/
+test-results/
+*.log
+jasmine-vitest-*.md

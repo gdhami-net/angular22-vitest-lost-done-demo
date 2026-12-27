@@ -1,0 +1,75 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": {
+    "packageManager": "npm",
+    "analytics": false
+  },
+  "newProjectRoot": "projects",
+  "projects": {
+    "lost-done": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "tsConfig": "tsconfig.app.json"
+          },
+          "configurations": {
+            "production": {
+              "outputHashing": "all"
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "runner": "vitest",
+            "tsConfig": "tsconfig.spec.json",
+            "polyfills": [],
+            "include": [
+              "migrated/**/*.spec.ts"
+            ]
+          },
+          "configurations": {
+            "strict": {
+              "runnerConfig": "vitest-strict.config.ts"
+            },
+            "strict-setup": {
+              "setupFiles": [
+                "src/test-setup/has-assertions.ts"
+              ]
+            },
+            "zone": {
+              "polyfills": [
+                "zone.js"
+              ]
+            }
+          }
+        },
+        "test-jasmine": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "tsconfig.spec.jasmine.json",
+            "include": [
+              "src/jasmine/**/*.spec.ts"
+            ],
+            "browsers": "ChromeHeadless",
+            "watch": false,
+            "polyfills": []
+          }
+        }
+      }
+    }
+  }
+}
