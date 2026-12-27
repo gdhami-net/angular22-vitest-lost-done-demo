@@ -1,0 +1,791 @@
+{
+  "karma-broken": {
+    "exit": 127,
+    "ran": -1,
+    "total": -1,
+    "failedCount": 0,
+    "failed": [],
+    "ms": 3419
+  },
+  "karma-working": {
+    "exit": 127,
+    "ran": -1,
+    "total": -1,
+    "failedCount": 0,
+    "failed": [],
+    "ms": 3272
+  },
+  "migrated-total-of-1": {
+    "exit": 1,
+    "tests": {
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 14448
+  },
+  "migrated-total-of-2": {
+    "exit": 1,
+    "tests": {
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 12573
+  },
+  "migrated-total-of-3": {
+    "exit": 1,
+    "tests": {
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 11314
+  },
+  "migrated-total-delay-1": {
+    "exit": 1,
+    "tests": {
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 12618
+  },
+  "migrated-total-delay-2": {
+    "exit": 0,
+    "tests": {
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 11005
+  },
+  "migrated-total-delay-3": {
+    "exit": 0,
+    "tests": {
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 7489
+  },
+  "migrated-total-http-1": {
+    "exit": 1,
+    "tests": {
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 4623
+  },
+  "migrated-total-http-2": {
+    "exit": 1,
+    "tests": {
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 4558
+  },
+  "migrated-total-http-3": {
+    "exit": 1,
+    "tests": {
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 4794
+  },
+  "migrated-save-timeout-1": {
+    "exit": 0,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5662
+  },
+  "migrated-save-timeout-2": {
+    "exit": 0,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 6135
+  },
+  "migrated-save-timeout-3": {
+    "exit": 0,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 4354
+  },
+  "migrated-saved-subscribe-1": {
+    "exit": 0,
+    "tests": {
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 6302
+  },
+  "migrated-saved-subscribe-2": {
+    "exit": 0,
+    "tests": {
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 4913
+  },
+  "migrated-saved-subscribe-3": {
+    "exit": 0,
+    "tests": {
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5133
+  },
+  "migrated-saved-done-only-1": {
+    "exit": 1,
+    "tests": {},
+    "errors": 0,
+    "buildError": true,
+    "ms": 3113
+  },
+  "migrated-saved-done-only-2": {
+    "exit": 1,
+    "tests": {},
+    "errors": 0,
+    "buildError": true,
+    "ms": 3263
+  },
+  "migrated-saved-done-only-3": {
+    "exit": 1,
+    "tests": {},
+    "errors": 0,
+    "buildError": true,
+    "ms": 2986
+  },
+  "migrated-all-1": {
+    "exit": 1,
+    "tests": {},
+    "errors": 0,
+    "buildError": true,
+    "ms": 3340
+  },
+  "migrated-all-2": {
+    "exit": 1,
+    "tests": {},
+    "errors": 0,
+    "buildError": true,
+    "ms": 2907
+  },
+  "migrated-all-3": {
+    "exit": 1,
+    "tests": {},
+    "errors": 0,
+    "buildError": true,
+    "ms": 3123
+  },
+  "migrated-nested-1": {
+    "exit": 1,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      },
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 2,
+    "buildError": false,
+    "ms": 5205
+  },
+  "migrated-nested-2": {
+    "exit": 1,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      },
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 3,
+    "buildError": false,
+    "ms": 7474
+  },
+  "migrated-nested-3": {
+    "exit": 1,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      },
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 4,
+    "buildError": false,
+    "ms": 9346
+  },
+  "migrated-nested-working": {
+    "exit": 0,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      },
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 7765
+  },
+  "zone-total-of": {
+    "exit": 1,
+    "tests": {
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 6951
+  },
+  "zone-total-delay": {
+    "exit": 0,
+    "tests": {
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5890
+  },
+  "zone-total-http": {
+    "exit": 1,
+    "tests": {
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 6202
+  },
+  "zone-save-timeout": {
+    "exit": 0,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 6046
+  },
+  "zone-saved-subscribe": {
+    "exit": 0,
+    "tests": {
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 4777
+  },
+  "zone-saved-done-only": {
+    "exit": 1,
+    "tests": {},
+    "errors": 0,
+    "buildError": true,
+    "ms": 3608
+  },
+  "strict-nested-broken": {
+    "exit": 1,
+    "tests": {
+      "save-timeout": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      },
+      "saved-subscribe": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      },
+      "total-delay": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      },
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 3,
+    "buildError": false,
+    "ms": 6084
+  },
+  "strict-nested-working": {
+    "exit": 1,
+    "tests": {
+      "save-timeout": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      },
+      "saved-subscribe": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      },
+      "total-delay": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      },
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 8360
+  },
+  "strictsetup-nested-working": {
+    "exit": 1,
+    "tests": {
+      "save-timeout": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      },
+      "saved-subscribe": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      },
+      "total-delay": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      },
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 6399
+  },
+  "strict-total-of-working": {
+    "exit": 0,
+    "tests": {
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5182
+  },
+  "strict-total-delay-working": {
+    "exit": 1,
+    "tests": {
+      "total-delay": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5596
+  },
+  "strict-total-http-working": {
+    "exit": 0,
+    "tests": {
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5440
+  },
+  "strict-save-timeout-working": {
+    "exit": 1,
+    "tests": {
+      "save-timeout": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5931
+  },
+  "strict-saved-subscribe-working": {
+    "exit": 1,
+    "tests": {
+      "saved-subscribe": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 6211
+  },
+  "plain-no-expect-working": {
+    "exit": 0,
+    "tests": {
+      "G:/Projects/gdhami.net/demos/angular22-vitest-lost-done-demo/src/extra/no-expect.spec.ts": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 7083
+  },
+  "strict-no-expect-working": {
+    "exit": 1,
+    "tests": {
+      "G:/Projects/gdhami.net/demos/angular22-vitest-lost-done-demo/src/extra/no-expect.spec.ts": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 8805
+  },
+  "strictsetup-no-expect-working": {
+    "exit": 1,
+    "tests": {
+      "G:/Projects/gdhami.net/demos/angular22-vitest-lost-done-demo/src/extra/no-expect.spec.ts": {
+        "status": "failed",
+        "message": "Error: expected any number of assertion, but got none"
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 7621
+  },
+  "repaired-broken": {
+    "exit": 1,
+    "tests": {
+      "save-timeout": {
+        "status": "failed",
+        "message": "AssertionError: expected 'saving' to be 'saved' // Object.is equality"
+      },
+      "saved-done-only": {
+        "status": "failed",
+        "message": "TestTimeoutError: Test timed out in 5000ms."
+      },
+      "saved-subscribe": {
+        "status": "failed",
+        "message": "TestTimeoutError: Test timed out in 5000ms."
+      },
+      "total-delay-promise": {
+        "status": "failed",
+        "message": "TestTimeoutError: Test timed out in 5000ms."
+      },
+      "total-delay": {
+        "status": "failed",
+        "message": "AssertionError: expected 650 to be 1650 // Object.is equality"
+      },
+      "total-http": {
+        "status": "failed",
+        "message": "AssertionError: expected 650 to be 1650 // Object.is equality"
+      },
+      "total-of": {
+        "status": "failed",
+        "message": "AssertionError: expected 650 to be 1650 // Object.is equality"
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 16752
+  },
+  "repaired-working": {
+    "exit": 0,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      },
+      "saved-done-only": {
+        "status": "passed",
+        "message": ""
+      },
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-delay-promise": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5059
+  },
+  "repaired-working-strict": {
+    "exit": 0,
+    "tests": {
+      "save-timeout": {
+        "status": "passed",
+        "message": ""
+      },
+      "saved-done-only": {
+        "status": "passed",
+        "message": ""
+      },
+      "saved-subscribe": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-delay-promise": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-delay": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-http": {
+        "status": "passed",
+        "message": ""
+      },
+      "total-of": {
+        "status": "passed",
+        "message": ""
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 7423
+  },
+  "repaired-total-of-broken": {
+    "exit": 1,
+    "tests": {
+      "total-of": {
+        "status": "failed",
+        "message": "AssertionError: expected 650 to be 1650 // Object.is equality"
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5646
+  },
+  "repaired-total-delay-broken": {
+    "exit": 1,
+    "tests": {
+      "total-delay": {
+        "status": "failed",
+        "message": "AssertionError: expected 650 to be 1650 // Object.is equality"
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5524
+  },
+  "repaired-total-http-broken": {
+    "exit": 1,
+    "tests": {
+      "total-http": {
+        "status": "failed",
+        "message": "AssertionError: expected 650 to be 1650 // Object.is equality"
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 6657
+  },
+  "repaired-save-timeout-broken": {
+    "exit": 1,
+    "tests": {
+      "save-timeout": {
+        "status": "failed",
+        "message": "AssertionError: expected 'saving' to be 'saved' // Object.is equality"
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 5417
+  },
+  "repaired-saved-subscribe-broken": {
+    "exit": 1,
+    "tests": {
+      "saved-subscribe": {
+        "status": "failed",
+        "message": "TestTimeoutError: Test timed out in 5000ms."
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 16603
+  },
+  "repaired-saved-done-only-broken": {
+    "exit": 1,
+    "tests": {
+      "saved-done-only": {
+        "status": "failed",
+        "message": "TestTimeoutError: Test timed out in 5000ms."
+      }
+    },
+    "errors": 0,
+    "buildError": false,
+    "ms": 23224
+  },
+  "repaired-total-delay-promise-broken": {
+    "exit": 1,
+    "tests": {
+      "total-delay-promise": {
+        "status": "failed",
+        "message": "TestTimeoutError: Test timed out in 5000ms."
+      }
+    },
+    "errors": 1,
+    "buildError": false,
+    "ms": 21480
+  }
+}

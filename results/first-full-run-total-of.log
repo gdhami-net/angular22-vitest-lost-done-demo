@@ -1,0 +1,38 @@
+> Building...
+√ Building...
+Application bundle generation complete. [3.062 seconds] - 2026-12-27T19:11:50.752Z
+
+
+ RUN  v5.1.2 G:/Projects/gdhami.net/demos/angular22-vitest-lost-done-demo
+
+ ✓ |lost-done| src/migrated/total-of.spec.ts (1 test) 14ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+     Errors  1 error
+   Start at  20:11:52
+   Duration  4.58s (environment 84%, setup 11%, transform 4%, worker 1%)
+
+JSON report written to G:/Projects/gdhami.net/demos/angular22-vitest-lost-done-demo/.work/migrated-total-of-1.json
+
+⎯⎯⎯⎯⎯⎯ Unhandled Errors ⎯⎯⎯⎯⎯⎯
+
+Vitest caught 1 unhandled error during the test run.
+This might cause false positive tests. Resolve unhandled errors to make sure your tests are not affected.
+
+⎯⎯⎯⎯⎯ Uncaught Exception ⎯⎯⎯⎯⎯
+AssertionError: expected 650 to be 1650 // Object.is equality
+ ❯ Object.next src/migrated/total-of.spec.ts:8:21
+ ❯ ConsumerObserver.next node_modules/rxjs/dist/cjs/internal/Subscriber.js:113:33
+ ❯ Subscriber._next node_modules/rxjs/dist/cjs/internal/Subscriber.js:80:26
+ ❯ Subscriber.next node_modules/rxjs/dist/cjs/internal/Subscriber.js:51:18
+ ❯ Observable._subscribe node_modules/rxjs/dist/cjs/internal/observable/innerFrom.js:109:24
+ ❯ Observable._trySubscribe node_modules/rxjs/dist/cjs/internal/Observable.js:41:25
+ ❯ node_modules/rxjs/dist/cjs/internal/Observable.js:35:31
+ ❯ Object.errorContext node_modules/rxjs/dist/cjs/internal/util/errorContext.js:22:9
+ ❯ Observable.subscribe node_modules/rxjs/dist/cjs/internal/Observable.js:26:24
+ ❯ src/migrated/total-of.spec.ts:7:34
+
+This error originated in "src/migrated/total-of.spec.ts" test file. It doesn't mean the error was thrown inside the file itself, but while it was running.
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
