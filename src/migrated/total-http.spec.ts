@@ -4,7 +4,7 @@ import { TestBed } from '@angular/core/testing';
 import { CartService } from '../app/cart.service';
 
 describe('totalFromServer() with HttpTestingController', () => {
-  it('adds up the cart', (done: DoneFn) => {
+  it('adds up the cart', async () => {
     TestBed.configureTestingModule({
       providers: [provideHttpClient(), provideHttpClientTesting()],
     });
@@ -13,7 +13,6 @@ describe('totalFromServer() with HttpTestingController', () => {
 
     cart.totalFromServer('c-42').subscribe((total) => {
       expect(total).toBe(1650);
-      done();
     });
     http.expectOne('/api/carts/c-42').flush({ prices: [250, 400, 1000] });
   });
