@@ -77,7 +77,8 @@ Angular 22.3.4 (`core`, `common`, `compiler`, `platform-browser`, `compiler-cli`
 `@angular/build` 22.3.2, `@angular/cli` 22.3.2, `@schematics/angular` 22.3.2,
 Vitest 5.1.2 on jsdom 31.3.0, RxJS 7.8.2, TypeScript 6.0.3, zone.js 0.16.4,
 Prettier 3.10.3, Karma 6.4.4, karma-jasmine 5.1.0, karma-chrome-launcher 3.2.0,
-karma-jasmine-html-reporter 2.3.0, jasmine-core 5.13.0, @types/jasmine 5.1.15.
+karma-jasmine-html-reporter 2.3.0, karma-coverage 2.2.1, jasmine-core 5.13.0,
+@types/jasmine 5.1.15.
 
 ## What one run looked like
 
@@ -98,6 +99,13 @@ log of the first `total-of` run, quoted in the post, as
 The five files together, three runs: 5 passed each time, and 2, 3, then 4
 unhandled errors. The counts for the late tests change between runs; the check
 asserts only what held in every run.
+
+Two more full runs on 2026-12-28 (`results/second-full-run.json`,
+`results/third-full-run.json`) gave the same picture for the asserted cases, and
+for the late ones: `total-delay` and `save-timeout` exit 0 in all six runs, and
+the five files together had 2 unhandled errors in all six. Over the three full
+runs, `total-delay` turned the run red once in nine, `save-timeout` never, and
+the five together had 2 unhandled errors seven times out of nine, 3 and 4 once each.
 
 ## Edge cases the post leaves out
 
@@ -122,7 +130,9 @@ asserts only what held in every run.
 - When `zone.js` is in `node_modules` and `polyfills` isn't set, the builder adds
   `zone.js` and `zone.js/testing` by itself. This demo sets `polyfills: []` and
   has a `zone` configuration for the zone.js runs.
-- The Karma builder's default setup needs `karma-jasmine-html-reporter`.
+- The Karma builder's default setup (no `karma.conf.js`) loads four plugins:
+  `karma-jasmine`, `karma-chrome-launcher`, `karma-jasmine-html-reporter` and
+  `karma-coverage`. Without the last two it stops before any test runs.
 - The diff search lists files, not tests, and only works while the migration is
   a commit of its own.
 - PR angular/angular-cli#34787 (open on 2026-12-27) changes the schematic to keep
