@@ -137,9 +137,9 @@ for (const c of CASES) {
   check(read(`.work/fresh/${c}.spec.ts`) === read(`src/migrated/${c}.spec.ts`), `${c}: src/migrated is that output after Prettier, byte for byte`);
 }
 const git = (args) => spawnSync('git', args, { encoding: 'utf8' }).stdout.replace(/\r\n/g, '\n');
-const listed = git(['diff', '-G', 'done\\(\\);', '--name-only', 'jasmine', 'vitest-migration', '--', '*.spec.ts']).trim().split('\n');
+const listed = git(['diff', '-G', 'done\\(\\)', '--name-only', 'jasmine', 'vitest-migration', '--', '*.spec.ts']).trim().split('\n');
 check(JSON.stringify(listed) === JSON.stringify(NESTED.map((c) => `src/migrated/${c}.spec.ts`).sort()),
-  `git diff -G'done\\(\\);' --name-only lists the ${NESTED.length} files that lost a nested done(), and only those`);
+  `git diff -G'done\\(\\)' --name-only lists the ${NESTED.length} files that lost a nested done(), and only those`);
 const oneTest = git(['diff', 'jasmine', 'vitest-migration', '--', 'src/migrated/saved-subscribe.spec.ts']).split('\n').filter((l) => /^[-+](?![-+])/.test(l));
 check(JSON.stringify(oneTest) === JSON.stringify([
   "-  it('announces the saved cart', (done: DoneFn) => {",

@@ -21,7 +21,7 @@ claim. It exits 1 if any line says FAIL.
    manual-migration TODO; the summary reports one TODO. After Prettier, the
    output is byte for byte `src/migrated/`, which is committed as the tag
    `vitest-migration` on top of the tag `jasmine`.
-2. `git diff -G'done\(\);' --name-only jasmine vitest-migration -- '*.spec.ts'`
+2. `git diff -G'done\(\)' --name-only jasmine vitest-migration -- '*.spec.ts'`
    lists the five files that lost a nested `done()`, and only those.
 3. The Jasmine specs in Karma (ChromeHeadless): all six fail on the broken
    service and pass on the working one.
